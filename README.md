@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [solution URL ](https://your-solution-url.com)
-- Live Site URL: [live site URL ](https://your-live-site-url.com)
+- Solution URL: [solution URL ](https://github.com/SaharQ1986/Frontend-Mentor---Blog-preview-card.git)
+- Live Site URL: [live site URL ](https://beautiful-sunflower-a2c882.netlify.app/)
 
 ## My process
 
